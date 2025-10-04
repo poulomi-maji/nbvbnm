@@ -1,0 +1,24 @@
+package PopUps;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+public class Notification_DemoQ {
+
+	public static void main(String[] args) throws InterruptedException {
+		ChromeOptions opts = new ChromeOptions();
+		opts.addArguments("--disable-notifications");
+		WebDriver driver = new ChromeDriver(opts);
+		driver.manage().window().maximize();
+		driver.get("https://demoapps.qspiders.com/ui/browserNot?sublist=0");
+		Thread.sleep(2000);
+		driver.findElement(By.id("browNotButton")).click();
+		Thread.sleep(2000);
+		driver.close();
+		System.out.println("==Execution Done==");
+
+	}
+
+}

@@ -1,0 +1,38 @@
+package DatadrivenTesting;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Iterator;
+
+import org.apache.poi.EncryptedDocumentException;
+import org.apache.poi.ss.usermodel.Row;
+import org.apache.poi.ss.usermodel.Sheet;
+import org.apache.poi.ss.usermodel.Workbook;
+import org.apache.poi.ss.usermodel.WorkbookFactory;
+
+public class GetMultipledata {
+
+	public static void main(String[] args) throws EncryptedDocumentException, IOException {
+		FileInputStream efis = new FileInputStream("./Resources/OrangeHRMexcel2.xlsx");
+		Workbook wb = WorkbookFactory.create(efis);
+		Sheet sheet = wb.getSheet("Org");
+		//get the row count
+		int lastrow = sheet.getLastRowNum();
+		System.out.println(lastrow);
+		
+		//multiple data
+		for (int i = 1; i < lastrow; i++) {
+			Row row = sheet.getRow(i);
+			
+			String cell1 = row.getCell(0).toString();
+		    String cell2 = row.getCell(1).getStringCellValue();
+		    System.out.println(cell1 +"/t" +cell2);
+			
+		}
+			
+			
+		}
+
+	}
+
+

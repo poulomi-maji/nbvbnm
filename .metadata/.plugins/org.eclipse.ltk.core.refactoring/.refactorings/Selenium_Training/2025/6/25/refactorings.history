@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Selenium_Basics.Synchronization_ExplicitWait&apos; to &apos;Synchronization_Fluent_wait&apos;&#x0D;&#x0A;- Original project: &apos;Selenium_Training&apos;&#x0D;&#x0A;- Original element: &apos;Selenium_Basics.Synchronization_ExplicitWait&apos;&#x0D;&#x0A;- Renamed element: &apos;Selenium_Basics.Synchronization_Fluent_wait&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Synchronization_ExplicitWait&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Selenium_Basics{Synchronization_ExplicitWait.java[Synchronization_ExplicitWait" matchStrategy="1" name="Synchronization_Fluent_wait" qualified="false" references="true" similarDeclarations="false" stamp="1750221054697" textual="false" version="1.0"/>
+</session>

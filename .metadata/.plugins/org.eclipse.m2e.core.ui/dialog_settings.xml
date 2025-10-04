@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\poulo\git\repository5\Selenium_Training\src\Selenium_Basics\Explicit_Wait_facebook.java"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\Rest_assured_API\src\test\java\ShopperStack\Resgister_asShopper.java"/>
+			<item value="C:\Users\poulo\git\allure-report\Allur_report_generation\testng.xml"/>
+			<item value="C:\Users\poulo\git\repository6\Basic_Selenium\src\test\java\OrangeHRM\ApplyForLeave.java"/>
+			<item value="C:\Users\poulo\git\repository5\Selenium_Training\src\Selenium_Basics\Practice_WindowHandles.java"/>
+			<item value="C:\Users\poulo\git\repository5\Selenium_Training\src\Selenium_Basics\Working_with_browser_method.java"/>
+			<item value="C:\Users\poulo\git\repository2\Selenium_Advanced_new\src\test\java\TestNG_CreateContactTestcase1\CreateContactTest.java"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\MockingPaymentServer"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\BackendTestingProject\src\test\java\PanCardMock\PaymentTest.java"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\BackendTestingProject\src\test\java\AuthTest\BasicAuthTest.java"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\advanced_selenium_Framework\src\test\java\CreateCampgaimTest\CreateCampaignWithDate.java"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\Selenium_Training\src\Selenium_Basics\Practice_WindowHandles.java"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\Selenium_Training"/>
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\Selenium_Training\src\Selenium_Basics\Exam_testCase3.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="selfpractice"/>
+			<item value="practiceGitwithGithub"/>
+			<item value="001"/>
+			<item value="Allur_report_generation"/>
+			<item value="RestAssured_HybridFramework"/>
+			<item value="Rest_assured_API"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="selfpractice"/>
+			<item value="practiceGitwithGithub"/>
+			<item value="HRM"/>
+			<item value="Allur_report_generation"/>
+			<item value="RestAssured_HybridFramework"/>
+			<item value="Rest_assured_API"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\poulo\eclipse-workspace\Selenium_training\Testing"/>
+			<item value="C:\Users\poulo\git\repository3\advanced_selenium_Framework"/>
+			<item value="https://github.com/Rahul-913/Testing.git&#x0A;"/>
+			<item value="C:\Users\poulo\git\repository5\Selenium_Training"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>
